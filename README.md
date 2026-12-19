@@ -18,7 +18,7 @@
 
 <h3 align="center">📈 31-day activity chart</h3>
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hoangvu-bit&theme=react-dark" alt="Activity Graph" />
+ <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hoangvu-bit&theme=react" alt="Profile Details" />
 </div>
 
 <br/>
