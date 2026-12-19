@@ -10,9 +10,9 @@
 
 <h3 align="center">📊 Github statistics</h3>
 <div align="center">
-  <!-- Đã xóa thẻ lỗi, chỉ giữ lại thẻ Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hoangvu-bit&theme=react-dark&hide_border=false" alt="Streak Stats" />
+  <img src="https://raw.githubusercontent.com/hoangvu-bit/mario-contribforvu/main/dist/stats-card.svg" alt="GitHub Stats" />
 </div>
+
 
 <br/>
 
