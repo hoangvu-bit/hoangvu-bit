@@ -13,13 +13,12 @@
   <img src="https://raw.githubusercontent.com/hoangvu-bit/mario-contribforvu/main/dist/stats-card.svg" alt="GitHub Stats" />
 </div>
 
-
 <br/>
 
 <h3 align="center">🍄 Mario Contribution Runner</h3>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/hoangvu-bit/mario-contribforvu/main/dist/mario-contrib.svg" alt="Mario Contribution" />
-</div> 
+  <img src="https://raw.githubusercontent.com/hoangvu-bit/mario-contribforvu/main/dist/mario-contrib.svg?v=3" alt="Mario Contribution" />
+</div>
 
 <br/>
 <p align="center" style="font-size: 12px; color: #888;">Thank you for visiting my profile!</p>
