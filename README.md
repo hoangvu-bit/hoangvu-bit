@@ -16,9 +16,9 @@
 
 <br/>
 
-<h3 align="center">📈 31-day activity chart</h3>
+<h3 align="center">🍄 Mario Contribution Runner</h3>
 <div align="center">
- <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hoangvu-bit&theme=react" alt="Profile Details" />
+  <img src="https://raw.githubusercontent.com/hoangvu-bit/mario-contribforvu/main/dist/mario-contrib.svg" alt="Mario Contribution" />
 </div>
 
 <br/>
